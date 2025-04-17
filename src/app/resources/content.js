@@ -52,7 +52,7 @@ const home = {
   label: "Accueil",
   title: person.name,
   description: `Développeur expérimenté avec plus de 3 ans en tant que Développeur Fullstack puis Lead développeur. Specialisé Typescript et Next.js, j'aime développer des solutions innovantes et utiles pour les utilisateurs.`,
-  headline: <>Développeur Fullstack spécialisé Typescript/Next.js</>,
+  headline: <>Développeur Fullstack spécialisé Typescript</>,
   subline: (
     <>
       Salut, moi c'est Thibault ! J'ai 23 ans et je suis un développeur expérimenté spécialisé en Typescript et Next.js. J'ai également de l'expérience en tant que Lead developer, et j'adore créer des applications innovantes et utiles.
