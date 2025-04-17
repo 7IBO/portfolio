@@ -72,7 +72,7 @@ export const Header = () => {
           >
             <Flex gap="4" vertical="center" textVariant="body-default-s">
               {routes["/"] && (
-                <ToggleButton prefixIcon="home" href="/" selected={pathname === "/"} />
+                <ToggleButton prefixIcon="home" href="/" selected={pathname === "/"} aria-label="Accéder à la page d'accueil" />
               )}
               <Line vert maxHeight="24" />
               {routes["/about"] && (
@@ -83,12 +83,14 @@ export const Header = () => {
                     href="/about"
                     label={about.label}
                     selected={pathname === "/about"}
+                    aria-label="Accéder à la page à propos"
                   />
                   <ToggleButton
                     className="s-flex-show"
                     prefixIcon="person"
                     href="/about"
                     selected={pathname === "/about"}
+                    aria-label="Accéder à la page à propos"
                   />
                 </>
               )}
@@ -98,14 +100,15 @@ export const Header = () => {
                     className="s-flex-hide"
                     prefixIcon="grid"
                     href="/work"
-                    label={work.label}
-                    selected={pathname.startsWith("/work")}
+                     selected={pathname.startsWith("/work")}
+                    aria-label="Accéder aux projets"
                   />
                   <ToggleButton
                     className="s-flex-show"
                     prefixIcon="grid"
                     href="/work"
                     selected={pathname.startsWith("/work")}
+                    aria-label="Accéder aux projets"
                   />
                 </>
               )}
@@ -117,12 +120,14 @@ export const Header = () => {
                     href="/blog"
                     label={blog.label}
                     selected={pathname.startsWith("/blog")}
+                    aria-label="Accéder au blog"
                   />
                   <ToggleButton
                     className="s-flex-show"
                     prefixIcon="book"
                     href="/blog"
                     selected={pathname.startsWith("/blog")}
+                    aria-label="Accéder au blog"
                   />
                 </>
               )}
@@ -134,12 +139,14 @@ export const Header = () => {
                     href="/gallery"
                     label={gallery.label}
                     selected={pathname.startsWith("/gallery")}
+                    aria-label="Accéder à la galerie"
                   />
                   <ToggleButton
                     className="s-flex-show"
                     prefixIcon="gallery"
                     href="/gallery"
                     selected={pathname.startsWith("/gallery")}
+                    aria-label="Accéder à la galerie"
                   />
                 </>
               )}
