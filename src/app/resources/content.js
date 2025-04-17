@@ -62,7 +62,7 @@ const home = {
 
 const about = {
   label: "À propos",
-  title: "À propos de moi - Thibault Fayard",
+  title: "À propos de moi",
   description: `Découvrez mes compétences, formations et experiences dans le domaine du développement. Spécialisé Typescript et Next.js, je suis compétent pour toutes sortes d'applications, web et mobiles.`,
   tableOfContent: {
     display: true,
