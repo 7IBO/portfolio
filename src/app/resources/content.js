@@ -1,19 +1,19 @@
 import { InlineCode } from "@/once-ui/components";
 
 const person = {
-  firstName: "Selene",
-  lastName: "Yu",
+  firstName: "Thibault",
+  lastName: "Fayard",
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Design Engineer",
+  role: "Développeur Fullstack",
   avatar: "/images/avatar.jpg",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  location: "Europe/Paris", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["Français", "Anglais"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter = {
-  display: true,
+  display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: (
     <>
@@ -29,12 +29,12 @@ const social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system/nextjs-starter",
+    link: "https://github.com/7ibo",
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/thibaultfayard/",
   },
   {
     name: "X",
@@ -44,27 +44,26 @@ const social = [
   {
     name: "Email",
     icon: "email",
-    link: "mailto:example@gmail.com",
+    link: "mailto:thibault.fayard.2001@gmail.com",
   },
 ];
 
 const home = {
-  label: "Home",
-  title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Design engineer and builder</>,
+  label: "Accueil",
+  title: person.name,
+  description: `Développeur expérimenté avec plus de 3 ans en tant que Développeur Fullstack puis Lead développeur. Specialisé Typescript et Next.js, j'aime développer des solutions innovantes et utiles pour les utilisateurs.`,
+  headline: <>Développeur Fullstack spécialisé Typescript/Next.js</>,
   subline: (
     <>
-      I'm Selene, a design engineer at <InlineCode>FLY</InlineCode>, where I craft intuitive
-      <br /> user experiences. After hours, I build my own projects.
+      Salut, moi c'est Thibault ! J'ai 23 ans et je suis un développeur expérimenté spécialisé en Typescript et Next.js. J'ai également de l'expérience en tant que Lead developer, et j'adore créer des applications innovantes et utiles.
     </>
   ),
 };
 
 const about = {
-  label: "About",
-  title: "About me",
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  label: "À propos",
+  title: "À propos de moi - Thibault Fayard",
+  description: `Découvrez mes compétences, formations et experiences dans le domaine du développement. Spécialisé Typescript et Next.js, je suis compétent pour toutes sortes d'applications, web et mobiles.`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -74,21 +73,19 @@ const about = {
   },
   calendar: {
     display: true,
-    link: "https://cal.com",
+    link: "https://cal.com/thibaultfayard",
   },
   intro: {
     display: true,
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Passionné par l'informatique depuis tout petit, j'ai débuté dans le développement web à la fin de mon bac professionnel. Aujourd'hui, avec plus de 3 ans d'expériences en tant qu'alternant, Développeur Fullstack puis Lead développeur, j'ai développé plusieurs applications innovantes dans le domaine de l'hydraulique. Je met un point d'honneur sur l'expérience utilisateur, le respect des bonnes pratiques de développement ainsi que l'accessibilité.
       </>
     ),
   },
   work: {
-    display: true, // set to false to hide this section
+    display: false, // set to false to hide this section
     title: "Work Experience",
     experiences: [
       {
@@ -134,7 +131,7 @@ const about = {
     ],
   },
   studies: {
-    display: true, // set to false to hide this section
+    display: false, // set to false to hide this section
     title: "Studies",
     institutions: [
       {
@@ -148,7 +145,7 @@ const about = {
     ],
   },
   technical: {
-    display: true, // set to false to hide this section
+    display: false, // set to false to hide this section
     title: "Technical skills",
     skills: [
       {
