@@ -18,11 +18,11 @@ export async function generateMetadata() {
     title: home.title,
     description: home.description,
     openGraph: {
-      title: `${person.firstName}'s Portfolio`,
-      description: "Portfolio website showcasing my work.",
+      title: person.firstName`,
+      description: home.description,
       url: baseURL,
-      siteName: `${person.firstName}'s Portfolio`,
-      locale: "en_US",
+      siteName: person.firstName,
+      locale: "fr_FR",
       type: "website",
     },
     robots: {
@@ -72,7 +72,7 @@ export default async function RootLayout({ children }: RootLayoutProps) {
   return (
     <Flex
       as="html"
-      lang="en"
+      lang="fr"
       background="page"
       data-neutral={style.neutral}
       data-brand={style.brand}
