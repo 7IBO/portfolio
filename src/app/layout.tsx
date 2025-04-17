@@ -18,7 +18,7 @@ export async function generateMetadata() {
     title: home.title,
     description: home.description,
     openGraph: {
-      title: person.firstName`,
+      title: person.firstName,
       description: home.description,
       url: baseURL,
       siteName: person.firstName,
