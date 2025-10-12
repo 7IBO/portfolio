@@ -1,0 +1,67 @@
+---
+title: "Fluidexpert Lab – Refonte complète d’une application interne de gestion d’analyses d’huiles"
+publishedAt: "2025-03-01"
+summary: "Refonte complète d’une application interne moderne pour la gestion des analyses d’huiles hydrauliques : saisie, suivi, rapports PDF dynamiques, et homogénéisation des données clients et machines."
+images:
+  - "/images/projects/fluidexpert-lab/cover.jpg"
+team:
+  - name: "Thibault Fayard"
+    role: "Lead Développeur & Développeur Fullstack"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/thibault-fayard/"
+---
+
+## Aperçu du projet
+
+Fluidexpert disposait d’une ancienne application interne, développée il y a plus de 15 ans, utilisée quotidiennement par les techniciens pour gérer les **analyses d’huiles hydrauliques**.  
+L’outil, obsolète et rigide, entraînait des erreurs de saisie, des doublons clients/machines et une absence totale de synchronisation avec l’ERP.  
+L’objectif du projet était de **moderniser entièrement cette application**, tant sur le plan technique qu’ergonomique, tout en préparant une future intégration complète dans l’écosystème numérique de Fluidexpert.
+
+## Fonctionnalités clés
+
+- **Application entièrement redéveloppée from scratch** avec **Next.js (App Router)**, **TypeScript**, **shadcn/ui** et **TailwindCSS**.  
+- **Gestion complète des entités clés** : clients, machines, huiles, analyses et prélèvements, via formulaires ergonomiques (React Hook Form, Tanstack Query).  
+- **Nouvelle étape de prélèvement** : préparation en amont des analyses, transformables en fiches complètes une fois les résultats obtenus.  
+- **Rapports PDF dynamiques** : génération à la demande, modifiable et exportable, sans rigidité post-création.  
+- **Dashboard fluide et réactif** : composants serveur, listes dynamiques, filtrage instantané et navigation optimisée.  
+- **Homogénéisation des données** : script de transformation pour corriger doublons, normaliser les adresses et unifier les références machines/fluides.  
+- **Sécurisation avancée** : gestion fine des rôles et des accès utilisateurs.  
+- **Préparation à la synchronisation ERP** pour fiabiliser les échanges de données et éviter toute redondance.
+
+## Technologies utilisées
+
+- **Next.js (App Router)** : pour une architecture moderne et scalable.  
+- **TypeScript** : pour un code robuste et maintenable.  
+- **Drizzle ORM** : pour un accès simplifié et typé à la base PostgreSQL.  
+- **PostgreSQL (Neon)** : pour le stockage structuré et performant des données.  
+- **shadcn/ui + TailwindCSS** : pour une interface moderne, accessible et cohérente.  
+- **React Hook Form & Tanstack Query** : pour la gestion fluide des formulaires et des données.  
+- **Server Actions** : pour une logique serveur côté Next.js sans dépendance API externe.  
+
+## Défis et enseignements
+
+Le principal défi résidait dans la **migration d’un système vieillissant vers une architecture moderne**, tout en assurant la continuité du service.  
+Parmi les difficultés rencontrées :
+- Uniformisation de données hétérogènes et parfois incohérentes issues de l’ancien système.  
+- Nécessité d’offrir une **expérience utilisateur fluide** pour des techniciens non techniques.  
+- Conception d’un **système de rapports dynamiques** capable d’être régénéré ou corrigé à tout moment.  
+
+Ce projet m’a permis de renforcer mes compétences en **conception d’applications internes complexes**, **gestion de la dette technique** et **transition d’un environnement legacy vers un écosystème moderne**.
+
+## Résultats
+
+- **Réduction drastique des erreurs de saisie** grâce à l’unification des données et à la nouvelle étape de prélèvement.  
+- **Gain de productivité** significatif pour les techniciens (saisie plus rapide, rapports modifiables à la demande).  
+- **Fiabilité accrue des informations clients et machines** en préparation à la synchronisation ERP.  
+- **Amélioration de la qualité des rapports livrés** : lisibilité, cohérence et enrichissement des données.  
+- **Adoption réussie par les équipes internes**, avec un déploiement en mars 2025.  
+
+## Évolutions prévues
+
+- **Gestion des interventions sur site** (rapports et synchronisation ERP).  
+- **Intégration IA** pour la détection automatique des niveaux de particules via images microscope.  
+- **Portail client externe** : consultation en ligne de l’historique des machines, analyses et rapports.
+
+---
+
+Ce projet illustre ma capacité à **moderniser une application legacy** en une solution performante, ergonomique et évolutive, au service des besoins métiers concrets.

@@ -1,4 +1,4 @@
-import { baseURL } from "@/app/resources";
+import { baseURL } from "@/resources";
 
 export default function robots() {
   return {
@@ -7,6 +7,6 @@ export default function robots() {
         userAgent: "*",
       },
     ],
-    sitemap: `https://${baseURL}/sitemap.xml`,
+    sitemap: `${baseURL}/sitemap.xml`,
   };
 }
