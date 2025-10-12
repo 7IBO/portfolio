@@ -8,8 +8,8 @@ const person = {
   },
   role: "Développeur Fullstack",
   avatar: "/images/avatar.jpg",
-  location: "Europe/Paris", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["Français", "Anglais"], // optional: Leave the array empty if you don't want to display languages
+  location: "Europe/Paris",
+  languages: ["Français", "Anglais"],
 };
 
 const newsletter = {
@@ -17,45 +17,27 @@ const newsletter = {
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: (
     <>
-      I occasionally write about design, technology, and share thoughts on the intersection of
-      creativity and engineering.
+      I occasionally write about design, technology, and share insights on the intersection
+      of creativity and engineering.
     </>
   ),
 };
 
 const social = [
-  // Links are automatically displayed.
-  // Import new icons in /once-ui/icons.ts
-  {
-    name: "GitHub",
-    icon: "github",
-    link: "https://github.com/7ibo",
-  },
-  {
-    name: "LinkedIn",
-    icon: "linkedin",
-    link: "https://www.linkedin.com/in/thibaultfayard/",
-  },
-  {
-    name: "X",
-    icon: "x",
-    link: "",
-  },
-  {
-    name: "Email",
-    icon: "email",
-    link: "mailto:thibault.fayard.2001@gmail.com",
-  },
+  { name: "GitHub", icon: "github", link: "https://github.com/7ibo" },
+  { name: "LinkedIn", icon: "linkedin", link: "https://www.linkedin.com/in/thibaultfayard/" },
+  { name: "X", icon: "x", link: "" },
+  { name: "Email", icon: "email", link: "mailto:thibault.fayard.2001@gmail.com" },
 ];
 
 const home = {
   label: "Accueil",
   title: person.name,
-  description: `Développeur expérimenté avec plus de 3 ans en tant que Développeur Fullstack puis Lead développeur. Specialisé Typescript et Next.js, j'aime développer des solutions innovantes et utiles pour les utilisateurs.`,
+  description: `Développeur Fullstack avec plus de 4 ans d’expérience, j’ai évolué de Développeur à Lead Developer. Spécialisé en Typescript et Next.js, je crée des applications innovantes et centrées utilisateur.`,
   headline: <>Développeur Fullstack spécialisé Typescript</>,
   subline: (
     <>
-      Salut, moi c'est Thibault ! J'ai 23 ans et je suis un développeur expérimenté spécialisé en Typescript et Next.js. J'ai également de l'expérience en tant que Lead developer, et j'adore créer des applications innovantes et utiles.
+      Bonjour ! Je m'appelle Thibault, j'ai 24 ans et je suis passionné par le développement web et mobile. J'ai acquis de l'expérience en tant que Lead Developer et j'aime créer des solutions utiles et innovantes pour les utilisateurs.
     </>
   ),
 };
@@ -63,7 +45,7 @@ const home = {
 const about = {
   label: "À propos",
   title: "À propos de moi",
-  description: `Découvrez mes compétences, formations et experiences dans le domaine du développement. Spécialisé Typescript et Next.js, je suis compétent pour toutes sortes d'applications, web et mobiles.`,
+  description: `Découvrez mon parcours, mes compétences et mes expériences en développement. Spécialisé en Typescript et Next.js, je suis capable de concevoir des applications performantes et accessibles.`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -80,50 +62,27 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Passionné par l'informatique depuis tout petit, j'ai débuté dans le développement web à la fin de mon bac professionnel. Aujourd'hui, avec plus de 3 ans d'expériences en tant qu'alternant, Développeur Fullstack puis Lead développeur, j'ai développé plusieurs applications innovantes dans le domaine de l'hydraulique. Je met un point d'honneur sur l'expérience utilisateur, le respect des bonnes pratiques de développement ainsi que l'accessibilité.
+        Passionné d'informatique depuis mon enfance, j'ai commencé le développement web à la fin de mon bac professionnel. Avec plus de 4 ans d’expérience, de Développeur Fullstack à Lead Developer, j’ai travaillé sur plusieurs applications innovantes, notamment dans l’hydraulique. J’accorde une importance particulière à l’expérience utilisateur, aux bonnes pratiques et à l’accessibilité.
       </>
     ),
   },
   work: {
-    display: false, // set to false to hide this section
-    title: "Work Experience",
+    display: true,
+    title: "Expériences professionnelles",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Fluidexpert",
+        timeframe: "2021 - Présent",
+        role: "Développeur Fullstack puis Lead Developer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Développement et maintenance d’applications web complexes en Typescript et Next.js pour le secteur de l’hydraulique.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
-          </>,
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
-        achievements: [
-          <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Évolution vers le rôle de Lead Developer, coordination technique et gestion d’équipe pour assurer la qualité et la scalabilité des applications.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Mise en place de bonnes pratiques de développement, tests automatisés et optimisation de l'expérience utilisateur.
           </>,
         ],
         images: [],
@@ -131,152 +90,101 @@ const about = {
     ],
   },
   studies: {
-    display: false, // set to false to hide this section
-    title: "Studies",
+    display: true,
+    title: "Formations",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "Formations continues et auto-apprentissage",
+        description: (
+          <>
+            Auto-formation avancée en Typescript, Next.js, développement fullstack, bonnes pratiques et design d'application.
+          </>
+        ),
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "CESI – Bachelor RIL",
+        description: <>Bachelor en Réseaux et Ingénierie Logicielle.</>,
+      },
+      {
+        name: "Lycée Mathias – BTS SIO option SLAM",
+        description: <>Formation en Services Informatiques aux Organisations, option Solutions Logicielles et Applications Métiers.</>,
       },
     ],
   },
   technical: {
-    display: false, // set to false to hide this section
-    title: "Technical skills",
+    display: true,
+    title: "Compétences techniques",
     skills: [
       {
-        title: "Figma",
-        description: <>Able to prototype in Figma with Once UI with unnatural speed.</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        title: "Langages et frameworks",
+        description: (
+          <>
+            Expert en <InlineCode>Typescript</InlineCode> et <InlineCode>Next.js</InlineCode>, avec expérience en React, Node.js, et développement fullstack moderne.
+          </>
+        ),
+        images: [],
       },
       {
-        title: "Next.js",
-        description: <>Building next gen apps with Next.js + Once UI + Supabase.</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        title: "Bases de données et backend",
+        description: (
+          <>
+            Expérience avec MongoDB, MySQL, PostgreSQL, Supabase et création d'API performantes et sécurisées.
+          </>
+        ),
+        images: [],
+      },
+      {
+        title: "UI/UX et outils de design",
+        description: (
+          <>
+            Conception d'interfaces utilisateurs accessibles et performantes avec Figma, MUI et shadcn/ui. Sensibilité particulière à l'expérience utilisateur et aux bonnes pratiques.
+          </>
+        ),
+        images: [],
+      },
+      {
+        title: "Méthodologies",
+        description: (
+          <>
+            Gestion de projets et workflow agile, respect des bonnes pratiques de développement, code maintenable et tests automatisés.
+          </>
+        ),
+        images: [],
       },
     ],
+  },
+  partnership: {
+    display: true,
+    title: "Partenariat",
+    description: (
+      <>
+        Mon site est référencé sur{" "}
+        <a href="https://jesuisnumerique.fr" target="_blank">
+          jesuisnumerique.fr
+        </a>
+        , plateforme de référencement des acteurs des services numériques.
+      </>
+    ),
   },
 };
 
 const blog = {
   label: "Blog",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
-  // Create new blog posts by adding a new .mdx file to app/blog/posts
-  // All posts will be listed on the /blog route
+  title: "Écrire sur le design et la tech",
+  description: `Découvrez les dernières publications de ${person.name}.`,
 };
 
 const work = {
-  label: "Work",
-  title: "My projects",
-  description: `Design and dev projects by ${person.name}`,
-  // Create new project pages by adding a new .mdx file to app/blog/posts
-  // All projects will be listed on the /home and /work routes
+  label: "Projets",
+  title: "Mes projets",
+  description: `Projets de design et développement par ${person.name}.`,
 };
 
 const gallery = {
-  label: "Gallery",
-  title: "My photo gallery",
-  description: `A photo collection by ${person.name}`,
-  // Images from https://pexels.com
-  images: [
-    {
-      src: "/images/gallery/img-01.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/img-02.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-03.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/img-04.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-05.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-06.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/img-07.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-08.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/img-09.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-10.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-11.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/img-12.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-13.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/img-14.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-  ],
+  label: "Galerie",
+  title: "Galerie photos",
+  description: `Une sélection de photos par ${person.name}.`,
+  images: [],
 };
 
-export { person, social, newsletter, home, about, blog, work, gallery };
+export { person, social, newsletter, home, about, partnership, blog, work, gallery };
