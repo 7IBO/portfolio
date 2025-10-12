@@ -184,7 +184,12 @@ const gallery = {
   label: "Galerie",
   title: "Galerie photos",
   description: `Une sélection de photos par ${person.name}.`,
-  images: [],
+  images: [
+    {
+      src: "/images/gallery/img-01.jpg",
+      alt: "image", orientation: "vertical",
+    }
+  ],
 };
 
 export { person, social, newsletter, home, about, blog, work, gallery };
