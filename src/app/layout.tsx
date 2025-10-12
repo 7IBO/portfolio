@@ -16,6 +16,7 @@ import {
 } from "@once-ui-system/core";
 import { Footer, Header, RouteGuard, Providers } from "@/components";
 import { baseURL, effects, fonts, style, dataStyle, home } from "@/resources";
+
 export async function generateMetadata(): Promise<Metadata> {
   return Meta.generate({
     title: home.title,
@@ -35,7 +36,7 @@ export default async function RootLayout({
     <Flex
       suppressHydrationWarning
       as="html"
-      lang="en"
+      lang="fr"
       fillWidth
       className={classNames(
         fonts.heading.variable,

@@ -1,3 +1,5 @@
+import React from "react";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CustomMDX, ScrollToHash } from "@/components";
 import {
@@ -17,8 +19,6 @@ import {
 import { baseURL, about, blog, person } from "@/resources";
 import { formatDate } from "@/utils/formatDate";
 import { getPosts } from "@/utils/utils";
-import type { Metadata } from "next";
-import React from "react";
 import { Posts } from "@/components/blog/Posts";
 import { ShareSection } from "@/components/blog/ShareSection";
 
@@ -71,11 +71,6 @@ export default async function Blog({
   if (!post) {
     notFound();
   }
-
-  const avatars =
-    post.metadata.team?.map((person) => ({
-      src: person.avatar,
-    })) || [];
 
   return (
     <Row fillWidth>
@@ -155,7 +150,7 @@ export default async function Blog({
           <Column fillWidth gap="40" horizontal="center" marginTop="40">
             <Line maxWidth="40" />
             <Heading as="h2" variant="heading-strong-xl" marginBottom="24">
-              Recent posts
+              Articles récents
             </Heading>
             <Posts
               exclude={[post.slug]}
@@ -185,7 +180,7 @@ export default async function Blog({
           textVariant="label-default-s"
         >
           <Icon name="document" size="xs" />
-          On this page
+          Sur cette page
         </Row>
         <HeadingNav fitHeight />
       </Column>

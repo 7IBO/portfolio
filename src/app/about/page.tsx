@@ -1,3 +1,5 @@
+import React from "react";
+import type { Metadata } from "next";
 import {
   Avatar,
   Button,
@@ -15,9 +17,8 @@ import {
 import { baseURL, about, person, social } from "@/resources";
 import TableOfContents from "@/components/about/TableOfContents";
 import styles from "@/components/about/about.module.scss";
-import React from "react";
 
-export async function generateMetadata() {
+export async function generateMetadata(): Promise<Metadata> {
   return Meta.generate({
     title: about.title,
     description: about.description,
@@ -137,7 +138,7 @@ export default function About() {
                   name="calendar"
                   onBackground="brand-weak"
                 />
-                <Row paddingX="8">Schedule a call</Row>
+                <Row paddingX="8">Réserver un appel</Row>
                 <IconButton
                   href={about.calendar.link}
                   data-border="rounded"

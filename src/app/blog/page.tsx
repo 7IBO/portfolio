@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Column, Heading, Meta, Schema } from "@once-ui-system/core";
 import { Mailchimp } from "@/components";
 import { Posts } from "@/components/blog/Posts";
-import { baseURL, blog, person, newsletter } from "@/resources";
+import { baseURL, blog, person } from "@/resources";
 
 export async function generateMetadata(): Promise<Metadata> {
   return Meta.generate({
@@ -38,7 +38,7 @@ export default function Blog() {
         <Posts range={[2, 3]} columns="2" thumbnail direction="column" />
         <Mailchimp marginBottom="l" />
         <Heading as="h2" variant="heading-strong-xl" marginLeft="l">
-          Earlier posts
+          Articles précédents
         </Heading>
         <Posts range={[4]} columns="2" />
       </Column>
