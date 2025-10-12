@@ -49,7 +49,9 @@ const social: Social = [
 
 const home: Home = {
   path: "/",
-  image: "/images/og/home.jpg",
+  image: `/api/og/generate?title=${encodeURIComponent(
+    `${person.name} - ${person.role}`,
+  )}`,
   label: "Accueil",
   title: `${person.name} - ${person.role}`,
   description: `Développeur Fullstack avec plus de 4 ans d’expérience, j’ai évolué de Développeur à Lead Developer. Spécialisé en Typescript et Next.js, je crée des applications innovantes et centrées utilisateur.`,
