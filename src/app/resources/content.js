@@ -187,4 +187,4 @@ const gallery = {
   images: [],
 };
 
-export { person, social, newsletter, home, about, partnership, blog, work, gallery };
+export { person, social, newsletter, home, about, blog, work, gallery };
